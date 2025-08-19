@@ -11,7 +11,7 @@ steps{
 bat 'echo deploying'
 }
 }
-stages('Testing'){
+stage('Testing'){
 steps{
 bat 'echo Testing'
 }

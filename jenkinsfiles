@@ -1,0 +1,20 @@
+pipeline{
+agent any
+stages{
+stage('Build'){
+steps{
+ bat 'echo Buildg'
+}
+}
+stage('Deploy'){
+steps{
+bat 'echo deploying'
+}
+}
+stages('Testing'){
+steps{
+bat 'echo Testing'
+}
+}
+}
+}
